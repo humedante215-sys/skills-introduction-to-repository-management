@@ -1,0 +1,10 @@
+# Core functionality - changes here should be rare!
+/src/app.py @humedante215-sys
+/src/backend/database.py @humedante215-sys
+
+# Frontend changes can be reviewed by other teachers
+/src/static/ @humedante215-sys
+/src/templates/ @humedante215-sys
+
+# Documentation changes don't need special review
+*.md @humedante215-sys
